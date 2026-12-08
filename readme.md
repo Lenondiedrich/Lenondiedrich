@@ -26,11 +26,3 @@ I'm a student and passionate about technology. Welcome to my GitHub profile! Her
 ## Technologies
 
   [![My Skills](https://skillicons.dev/icons?i=nextjs,react,git,java,spring,html,css,js,ts,nodejs,nestjs,express,graphql,jest,prisma,sequelize,sass,styledcomponents,tailwind)](https://skillicons.dev)
- 
- ## Github Stats
- 
- <div>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Lenondiedrich&show_icons=true&hide_border=true&&count_private=true&include_all_commits=true" />
- <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=lenondiedrich&layout=compact&langs_count=8&hide_border=true" />
- </div>
-
